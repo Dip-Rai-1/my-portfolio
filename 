@@ -1,0 +1,173 @@
+[33mcommit 0831e395ab7ba97f975158a533793d0af277be3a[m[33m ([m[1;36mHEAD -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m)[m
+Author: Dip <dipurai815@gmail.com>
+Date:   Fri Jun 12 12:29:01 2026 +1000
+
+    feat: navbar and hero section
+
+[1mdiff --git a/src/App.jsx b/src/App.jsx[m
+[1mindex b26e66b..3adc234 100644[m
+[1m--- a/src/App.jsx[m
+[1m+++ b/src/App.jsx[m
+[36m@@ -1,7 +1,11 @@[m
+[32m+[m[32mimport Hero from "./components/Hero";[m
+[32m+[m[32mimport NavBar from "./components/NavBar";[m
+[32m+[m
+ function App() {[m
+   return ([m
+     <>[m
+[31m-      <h1 className="text-3xl font-bold underline">Hello World</h1>[m
+[32m+[m[32m      <NavBar />[m
+[32m+[m[32m      <Hero />[m
+     </>[m
+   );[m
+ }[m
+[1mdiff --git a/src/components/Hero.jsx b/src/components/Hero.jsx[m
+[1mnew file mode 100644[m
+[1mindex 0000000..af24b8a[m
+[1m--- /dev/null[m
+[1m+++ b/src/components/Hero.jsx[m
+[36m@@ -0,0 +1,93 @@[m
+[32m+[m[32mimport HeroStats from "./HeroStats";[m
+[32m+[m
+[32m+[m[32mexport default function Hero() {[m
+[32m+[m[32m  const stacks = [[m
+[32m+[m[32m    "React",[m
+[32m+[m[32m    "Node.js",[m
+[32m+[m[32m    "Express.js",[m
+[32m+[m[32m    "Python",[m
+[32m+[m[32m    "Azure",[m
+[32m+[m[32m    "OpenAi API",[m
+[32m+[m[32m    "MongoDB",[m
+[32m+[m[32m    "SQL",[m
+[32m+[m[32m    "Oracle",[m
+[32m+[m[32m    "Git",[m
+[32m+[m[32m  ];[m
+[32m+[m[32m  return ([m
+[32m+[m[32m    <section className="hero h-140 grid grid-cols-2 border-b px-10 py-20 border-border-default text-white">[m
+[32m+[m[32m      {/* first grid column */}[m
+[32m+[m[32m      <div className="hero-left py-5">[m
+[32m+[m[32m        <p className="text-sm border inline px-3 py-1.5 rounded-full text-text-accent">[m
+[32m+[m[32m          <span className="h-2 w-2 bg-green inline-block rounded-full mr-2"></span>[m
+[32m+[m[32m          Based in Sydney, Australia[m
+[32m+[m[32m        </p>[m
+[32m+[m[32m        <h1 className="text-5xl my-5">[m
+[32m+[m[32m          Full Stack <br />[m
+[32m+[m[32m          <span className="text-accent-primary">Developer</span>[m
+[32m+[m[32m        </h1>[m
+[32m+[m[32m        <p className="text-lg text-text-secondary">[m
+[32m+[m[32m          I build fast, modern web applications using React and nodejs.[m
+[32m+[m[32m          Currently Seeking junior developer roles in Sydney[m
+[32m+[m[32m        </p>[m
+[32m+[m[32m        <div className="btns my-8 flex gap-4">[m
+[32m+[m[32m          <button className="px-5 py-2 rounded-md bg-accent-primary border border-accent-dark">[m
+[32m+[m[32m            View my work[m
+[32m+[m[32m          </button>[m
+[32m+[m[32m          <button[m
+[32m+[m[32m            className="px-5 py-2 rounded-md border border-border-accent"[m
+[32m+[m[32m            type="button"[m
+[32m+[m[32m          >[m
+[32m+[m[32m            Resume[m
+[32m+[m[32m          </button>[m
+[32m+[m[32m        </div>[m
+[32m+[m
+[32m+[m[32m        <HeroStats />[m
+[32m+[m[32m      </div>[m
+[32m+[m
+[32m+[m[32m      {/* second grid column */}[m
+[32m+[m[32m      <div className="hero-right px-4 py-3 flex flex-col justify-center gap-6">[m
+[32m+[m[32m        {/* code card */}[m
+[32m+[m[32m        <div className="code-card bg-bg-secondary border border-border-default rounded-xl font-mono text-sm px-4 py-4">[m
+[32m+[m[32m          <div className="code-header flex gap-2">[m
+[32m+[m[32m            <div className="code-dot size-2.5 bg-red rounded-full"></div>[m
+[32m+[m[32m            <div className="code-dot size-2.5 bg-orange-400 rounded-full"></div>[m
+[32m+[m[32m            <div className="code-dot size-2.5 bg-green rounded-full"></div>[m
+[32m+[m[32m          </div>[m
+[32m+[m[32m          <div className="code-text my-3">[m
+[32m+[m[32m            <p>[m
+[32m+[m[32m              <span className="text-code-purple">const</span>{" "}[m
+[32m+[m[32m              <span className="text-code-teal"> developer</span> = {"{"}[m
+[32m+[m[32m            </p>[m
+[32m+[m[32m            <p>[m
+[32m+[m[32m              <span className="text-code-teal pl-4">name</span>: 'Dip Rai',[m
+[32m+[m[32m            </p>[m
+[32m+[m[32m            <p>[m
+[32m+[m[32m              <span className="text-code-teal pl-4">location</span>: 'Sydney,[m
+[32m+[m[32m              Au',[m
+[32m+[m[32m            </p>[m
+[32m+[m[32m            <p>[m
+[32m+[m[32m              <span className="text-code-teal pl-4">stack</span>: ['React',[m
+[32m+[m[32m              'Node.js', 'Python'],[m
+[32m+[m[32m            </p>[m
+[32m+[m[32m            <p>[m
+[32m+[m[32m              <span className="text-code-teal pl-4">openToWork</span>:{" "}[m
+[32m+[m[32m              <span className="text-code-purple">'true'</span>[m
+[32m+[m[32m            </p>[m
+[32m+[m[32m            <p>{"}"}</p>[m
+[32m+[m[32m          </div>[m
+[32m+[m[32m        </div>[m
+[32m+[m
+[32m+[m[32m        <div className="stack flex flex-wrap gap-2 text-sm">[m
+[32m+[m[32m          {stacks.map((stack, index) => ([m
+[32m+[m[32m            <span[m
+[32m+[m[32m              className=" py-1 px-2 rounded-full border border-border-accent bg-bg-card text-text-accent"[m
+[32m+[m[32m              key={index}[m
+[32m+[m[32m            >[m
+[32m+[m[32m              {stack}[m
+[32m+[m[32m            </span>[m
+[32m+[m[32m          ))}[m
+[32m+[m[32m        </div>[m
+[32m+[m[32m      </div>[m
+[32m+[m[32m    </section>[m
+[32m+[m[32m  );[m
+[32m+[m[32m}[m
+[1mdiff --git a/src/components/HeroStats.jsx b/src/components/HeroStats.jsx[m
+[1mnew file mode 100644[m
+[1mindex 0000000..773248e[m
+[1m--- /dev/null[m
+[1m+++ b/src/components/HeroStats.jsx[m
+[36m@@ -0,0 +1,18 @@[m
+[32m+[m[32mexport default function HeroStats() {[m
+[32m+[m[32m  return ([m
+[32m+[m[32m    <div className="stats flex gap-6">[m
+[32m+[m[32m      <div className="stat flex flex-col">[m
+[32m+[m[32m        <span className="text-2xl">5+</span>[m
+[32m+[m[32m        <span className="text-sm text-text-secondary">Projects Built</span>[m
+[32m+[m[32m      </div>[m
+[32m+[m[32m      <div className="stat flex flex-col">[m
+[32m+[m[32m        <span className="text-2xl">2</span>[m
+[32m+[m[32m        <span className="text-sm text-text-secondary">Degrees</span>[m
+[32m+[m[32m      </div>{" "}[m
+[32m+[m[32m      <div className="stat flex flex-col">[m
+[32m+[m[32m        <span className="text-2xl">5+</span>[m
+[32m+[m[32m        <span className="text-sm text-text-secondary">Years coding</span>[m
+[32m+[m[32m      </div>[m
+[32m+[m[32m    </div>[m
+[32m+[m[32m  );[m
+[32m+[m[32m}[m
+[1mdiff --git a/src/components/NavBar.jsx b/src/components/NavBar.jsx[m
+[1mnew file mode 100644[m
+[1mindex 0000000..44ce1f2[m
+[1m--- /dev/null[m
+[1m+++ b/src/components/NavBar.jsx[m
+[36m@@ -0,0 +1,26 @@[m
+[32m+[m[32mexport default function NavBar() {[m
+[32m+[m[32m  return ([m
+[32m+[m[32m    <header className="flex justify-between items-center px-10 py-6 border-b border-border-default">[m
+[32m+[m[32m      <h1 className="text-text-primary text-lg flex items-center">[m
+[32m+[m[32m        <span className="h-2 w-2 bg-accent-primary inline-block rounded-full mr-2"></span>[m
+[32m+[m[32m        Dip Rai[m
+[32m+[m[32m      </h1>[m
+[32m+[m[32m      <nav className="navbar text-text-secondary">[m
+[32m+[m[32m        <ul className="flex text-base">[m
+[32m+[m[32m          <li className="mx-2">[m
+[32m+[m[32m            <a href="">Projects</a>[m
+[32m+[m[32m          </li>[m
+[32m+[m[32m          <li className="mx-2">[m
+[32m+[m[32m            <a href="">Skills</a>[m
+[32m+[m[32m          </li>[m
+[32m+[m[32m          <li className="mx-2">[m
+[32m+[m[32m            <a href="">Contacts</a>[m
+[32m+[m[32m          </li>[m
+[32m+[m[32m        </ul>[m
+[32m+[m[32m      </nav>[m
+[32m+[m[32m      <h4 className="px-4 py-1 text-text-accent text-[13px] border border-accent-primar

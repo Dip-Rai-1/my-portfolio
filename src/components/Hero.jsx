@@ -14,7 +14,7 @@ export default function Hero() {
     "Git",
   ];
   return (
-    <section className="hero h-140 grid grid-cols-2 border-b px-10 py-20 border-border-default text-white">
+    <section className="hero h-140 grid grid-cols-2 px-10 py-20 border-border-default text-white">
       {/* first grid column */}
       <div className="hero-left py-5">
         <p className="text-sm border inline px-3 py-1.5 rounded-full text-text-accent">

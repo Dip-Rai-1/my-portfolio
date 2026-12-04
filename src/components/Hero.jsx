@@ -14,38 +14,41 @@ export default function Hero() {
     "Git",
   ];
   return (
-    <section className="hero h-140 grid grid-cols-2 px-10 py-20 border-border-default text-white">
+    <section className="hero hero-glow grid grid-cols-1 lg:grid-cols-2 gap-10 px-6 md:px-10 py-12 lg:py-20 text-white">
       {/* first grid column */}
       <div className="hero-left py-5">
         <p className="text-sm border inline px-3 py-1.5 rounded-full text-text-accent">
           <span className="h-2 w-2 bg-green inline-block rounded-full mr-2"></span>
           Based in Sydney, Australia
         </p>
-        <h1 className="text-5xl my-5">
+        <h1 className="text-4xl md:text-5xl my-5">
           Full Stack <br />
-          <span className="text-accent-primary">Developer</span>
+          <span className="bg-linear-to-r from-accent-light to-code-teal bg-clip-text text-transparent">Developer</span>
         </h1>
         <p className="text-lg text-text-secondary">
-          I build fast, modern web applications using React and nodejs.
-          Currently Seeking junior developer roles in Sydney
+          I build fast, modern web applications with React and Node.js, from
+          the interface to the API and database. Currently seeking junior
+          developer roles in Sydney.
         </p>
-        <div className="btns my-8 flex gap-4">
-          <button className="px-5 py-2 rounded-md bg-accent-primary border border-accent-dark">
+        <div className="btns my-8 flex flex-wrap gap-4">
+          <a className="btn-primary" href="#projects">
             View my work
-          </button>
-          <button
-            className="px-5 py-2 rounded-md border border-border-accent"
-            type="button"
+          </a>
+          <a
+            className="btn-outline"
+            href="/Dip_Resume.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
           >
             Resume
-          </button>
+          </a>
         </div>
 
         <HeroStats />
       </div>
 
       {/* second grid column */}
-      <div className="hero-right px-4 py-3 flex flex-col justify-center gap-6">
+      <div className="hero-right py-3 flex flex-col justify-center gap-6">
         {/* code card */}
         <div className="code-card bg-bg-secondary border border-border-default rounded-xl font-mono text-sm px-4 py-4">
           <div className="code-header flex gap-2">
@@ -71,7 +74,7 @@ export default function Hero() {
             </p>
             <p>
               <span className="text-code-teal pl-4">openToWork</span>:{" "}
-              <span className="text-code-purple">'true'</span>
+              <span className="text-code-purple">true</span>
             </p>
             <p>{"}"}</p>
           </div>

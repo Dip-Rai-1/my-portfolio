@@ -2,7 +2,7 @@
 
 A fast, responsive personal portfolio built with **React**, **Vite** and **Tailwind CSS**. It showcases my projects, skills and background as a full stack developer based in Sydney, Australia, and includes a working contact form.
 
-**Live site:** [YOUR-LIVE-URL-HERE](https://your-live-url-here)
+**Live site:** https://my-portfolio-tan-chi-31.vercel.app/#
 
 <!-- Add a screenshot or GIF here, e.g. ![Portfolio preview](./public/preview.png) -->
 
@@ -28,23 +28,23 @@ A fast, responsive personal portfolio built with **React**, **Vite** and **Tailw
 
 ## Tech stack
 
-| Area | Tools |
-| --- | --- |
-| Framework | React |
-| Build tool | Vite |
-| Styling | Tailwind CSS |
-| Linting | ESLint |
+| Area          | Tools                             |
+| ------------- | --------------------------------- |
+| Framework     | React                             |
+| Build tool    | Vite                              |
+| Styling       | Tailwind CSS                      |
+| Linting       | ESLint                            |
 | Form handling | Web3Forms or Formspree (optional) |
-| Hosting | Vercel |
+| Hosting       | Vercel                            |
 
 ## Projects featured
 
-| Project | Description | Tech |
-| --- | --- | --- |
-| **ResumeAI** | AI-powered resume reviewer with scores, keyword gaps and suggestions | React, Node.js, Express, OpenAI API |
-| **Fast React Pizza Co.** | Full stack pizza ordering app with real-time order tracking and GPS address detection | React, Redux, React Router |
-| **Self Password Reset** | Institutional password reset system for ATMC using Azure AD and Microsoft Authenticator | Node.js, Azure AD, Express |
-| **React Quiz App** | Interactive timed quiz app built with useReducer and Context API | React, Context API, useReducer |
+| Project                  | Description                                                                             | Tech                                |
+| ------------------------ | --------------------------------------------------------------------------------------- | ----------------------------------- |
+| **ResumeAI**             | AI-powered resume reviewer with scores, keyword gaps and suggestions                    | React, Node.js, Express, OpenAI API |
+| **Fast React Pizza Co.** | Full stack pizza ordering app with real-time order tracking and GPS address detection   | React, Redux, React Router          |
+| **Self Password Reset**  | Institutional password reset system for ATMC using Azure AD and Microsoft Authenticator | Node.js, Azure AD, Express          |
+| **React Quiz App**       | Interactive timed quiz app built with useReducer and Context API                        | React, Context API, useReducer      |
 
 ## Project structure
 
@@ -88,7 +88,7 @@ my-portfolio/
 
 ```bash
 # Clone the repository
-git clone https://github.com/Dip-Rai-1/YOUR-REPO-NAME.git
+git clone https://github.com/Dip-Rai-1/my-portfolio.git
 cd YOUR-REPO-NAME
 
 # Install dependencies
@@ -102,12 +102,12 @@ The site runs at the local address shown in the terminal (usually `http://localh
 
 ### Available scripts
 
-| Command | What it does |
-| --- | --- |
-| `npm run dev` | Starts the development server with hot reload |
-| `npm run build` | Creates an optimised production build in `dist/` |
-| `npm run preview` | Serves the production build locally |
-| `npm run lint` | Checks the code with ESLint |
+| Command           | What it does                                     |
+| ----------------- | ------------------------------------------------ |
+| `npm run dev`     | Starts the development server with hot reload    |
+| `npm run build`   | Creates an optimised production build in `dist/` |
+| `npm run preview` | Serves the production build locally              |
+| `npm run lint`    | Checks the code with ESLint                      |
 
 ## Customising the content
 
@@ -124,10 +124,12 @@ Most changes happen in `src/data/`:
 The form works with either service. Both are free to start, but check their current plans.
 
 **Web3Forms**
+
 1. Enter your email at [web3forms.com](https://web3forms.com) to receive an access key.
 2. Set `web3formsKey` in `src/data/contact.js`.
 
 **Formspree**
+
 1. Create a form at [formspree.io](https://formspree.io).
 2. Set `formspreeId` in `src/data/contact.js` (the part after `/f/` in the form URL).
 
